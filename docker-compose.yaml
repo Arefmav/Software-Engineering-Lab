@@ -4,6 +4,6 @@ services:
     build: .
     image: miniorder:v1
     ports:
-      - "8000:80800"
+      - "8000:8000"
 
 
